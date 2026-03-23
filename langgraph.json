@@ -1,0 +1,6 @@
+{
+    "graphs" : {
+        "rag-agent" : "./rag_agent_server.ts:graph"
+    },
+    "env" : ".env"
+}
